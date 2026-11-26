@@ -6,6 +6,8 @@ members = ["crates/nex-proto", "crates/nex-server", "crates/nex"]
 version = "0.1.0"
 edition = "2021"
 publish = false
+license = "MIT"
+repository = "https://github.com/thinkany-ai/nex"
 
 [workspace.dependencies]
 nex-proto = { path = "crates/nex-proto" }

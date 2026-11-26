@@ -4,6 +4,8 @@ description = "nex relay: multi-tenant device registry, console, pairing, and We
 version.workspace = true
 edition.workspace = true
 publish.workspace = true
+license.workspace = true
+repository.workspace = true
 
 [[bin]]
 name = "nex-server"

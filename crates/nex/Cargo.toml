@@ -4,6 +4,8 @@ description = "nex client SDK and CLI: register devices, go online, reach servic
 version.workspace = true
 edition.workspace = true
 publish.workspace = true
+license.workspace = true
+repository.workspace = true
 
 [lib]
 path = "src/lib.rs"
